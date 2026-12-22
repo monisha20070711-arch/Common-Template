@@ -1,4 +1,9 @@
-# Build output
+# Build output & dependencies
+**/node_modules/
+**/.expo/
+**/.expo-test-bundle/
+**/dist/
+**/web-build/
 **/.dart_tool/
 **/build/
 **/.idea/
@@ -7,12 +12,28 @@
 **/android/local.properties
 **/.flutter-plugins-dependencies
 *.cache.dill*
+*.tsbuildinfo
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Large mobile binaries (published via GitHub Releases)
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
 
 # Session logs stay local; the folder is kept via .gitkeep
 *.log
 !**/.gitkeep
 
-# Generated keylogger binaries/build output (setup/ template and promoted keylogger/)
+# Generated keylogger binaries/build output
 **/keylogger/Windows/klog.exe
 **/keylogger/Windows/klog_main.exe
 **/keylogger/Windows/*.obj
